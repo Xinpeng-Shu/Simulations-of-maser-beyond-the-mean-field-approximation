@@ -9,7 +9,7 @@ Numerical simulations of room-temperature maser dynamics beyond the mean-field a
    - `real distribution with smooth pumping.ipynb`
    - `comparison of results.ipynb`
 
-For detailed instructions for setting up, please see Manual for Setting Up Julia and Reproducing Results.pdf.
+For detailed instructions for setting up, please see  - `Manual for Setting Up Julia and Reproducing Results.pdf.
 
 # Author
 
